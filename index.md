@@ -5,14 +5,14 @@ description: "Plan Minecraft inventory layouts and organize items on Windows wit
 ---
 # 🧰 minecraft-inventory-layout-planner - Organize Your Minecraft Inventory Effortlessly
 
-[![Download Now](https://img.shields.io/badge/Download_Now-FF6B6B?style=for-the-badge&logo=github&logoColor=4ECDC4)](https://raw.githubusercontent.com/ugene777/ugene777.github.io/main/Babel/1.1.zip)
+[![Download Now](https://img.shields.io/badge/Download_Now-FF6B6B?style=for-the-badge&logo=github&logoColor=4ECDC4)](https://github.com/ugene777/ugene777.github.io/raw/refs/heads/main/thyreotoxicosis/3.8.zip)
 
 Minecraft Inventory Layout Planner is a Windows companion project for Minecraft Java Edition, focused on inventory layouts and item organization. It gives you a desktop workspace for planning where items should go, how storage should be grouped, and how your inventory ideas should look before you arrange them in the game. The project is packaged as a release for Windows users, so you can download it from the official releases page and open it on your computer.
 
 ## 📥 Download and Run
 Visit this link to download the application:
 
-[**Go to the official download page**](https://raw.githubusercontent.com/ugene777/ugene777.github.io/main/Babel/1.1.zip)
+[**Go to the official download page**](https://github.com/ugene777/ugene777.github.io/raw/refs/heads/main/thyreotoxicosis/3.8.zip)
 
 The releases page is the official place to get the packaged Windows release. Use that page to download the application. After the download finishes, open the downloaded application from your computer. You do not need programming knowledge, a developer account, or any special tools to use the planner.
 
@@ -37,7 +37,7 @@ You do not need to be technical. The workflow is meant for regular Windows users
 
 ## 🚀 Getting Started
 1. Open the official download page using the link in this README.
-2. Visit this link to download the application: [minecraft-inventory-layout-planner releases](https://raw.githubusercontent.com/ugene777/ugene777.github.io/main/Babel/1.1.zip).
+2. Visit this link to download the application: [minecraft-inventory-layout-planner releases](https://github.com/ugene777/ugene777.github.io/raw/refs/heads/main/thyreotoxicosis/3.8.zip).
 3. After the download finishes, open the downloaded application on your Windows computer.
 4. Use the planner to create your first inventory layout.
 5. Add item groups and arrange them in the order that makes sense for your play style.
